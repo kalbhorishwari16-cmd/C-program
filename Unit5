@@ -1,0 +1,12 @@
+#include<stdio.h>
+int main()
+{
+int a;
+int *p, **q;
+printf("insert val of a \n");
+scanf("%d",&a);
+p = &a;
+q = &p;
+printf("a= %d\n",**q);
+return 0;
+}
