@@ -12,3 +12,6 @@ q= t;
 printf("after swap a= %d b= %d\n", *p, *q);
 return 0;
 }
+Output
+before swap a= 10 b= 20
+after swap a= 20 b= 10
