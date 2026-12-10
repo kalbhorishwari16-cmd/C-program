@@ -12,3 +12,6 @@ i++;
 printf("string length is= %d", i);
 return 0;
 }
+Output
+enter the string = sarthak
+string length is= 7
