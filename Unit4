@@ -24,5 +24,6 @@ printf("\nstring are equal");
 return 0;
 }
 Output
-enter the string = sarthak
-string lenfth is= 7
+enter the string 1= hii
+enter the string 2= hello
+string are not equal
