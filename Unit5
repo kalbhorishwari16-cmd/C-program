@@ -10,3 +10,7 @@ q = &p;
 printf("a= %d\n",**q);
 return 0;
 }
+Output
+insert val of a
+5
+a= 5
