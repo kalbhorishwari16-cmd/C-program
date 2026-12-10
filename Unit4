@@ -23,3 +23,6 @@ printf("\nstring are equal");
 }
 return 0;
 }
+Output
+enter the string = sarthak
+string lenfth is= 7
