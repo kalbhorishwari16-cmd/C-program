@@ -17,3 +17,8 @@ printf("div= %f\n", (float)**x/ **y);
 **y= *temp;
 return 0;
 }
+Output
+add= 30
+sub= -10
+mul= 200
+div= 0.500000
